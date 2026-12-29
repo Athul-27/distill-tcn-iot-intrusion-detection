@@ -1,0 +1,97 @@
+temperature,alpha,test_accuracy,test_precision,test_recall,test_f1,test_auc,model
+3.0,0.7,0.875104,0.8783037357544123,0.875104,0.8748393442568916,0.9342797792142223,"TCNWithAttention(
+  (network): TemporalConvNet(
+    (network): Sequential(
+      (0): TemporalBlock(
+        (conv1): Conv1d(1, 64, kernel_size=(2,), stride=(1,), padding=same)
+        (bn1): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout1): Dropout(p=0.2, inplace=False)
+        (conv2): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=same)
+        (bn2): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout2): Dropout(p=0.2, inplace=False)
+        (downsample): Conv1d(1, 64, kernel_size=(1,), stride=(1,))
+        (relu): ReLU()
+      )
+      (1): TemporalBlock(
+        (conv1): Conv1d(64, 128, kernel_size=(2,), stride=(1,), padding=same, dilation=(2,))
+        (bn1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout1): Dropout(p=0.2, inplace=False)
+        (conv2): Conv1d(128, 128, kernel_size=(2,), stride=(1,), padding=same, dilation=(2,))
+        (bn2): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout2): Dropout(p=0.2, inplace=False)
+        (downsample): Conv1d(64, 128, kernel_size=(1,), stride=(1,))
+        (relu): ReLU()
+      )
+    )
+  )
+  (attention): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=128, out_features=128, bias=True)
+  )
+  (layer_norm): LayerNorm((128,), eps=1e-05, elementwise_affine=True)
+  (global_pool): AdaptiveAvgPool1d(output_size=1)
+  (fc): Linear(in_features=128, out_features=2, bias=True)
+)"
+4.0,0.5,0.875328,0.8785521570921667,0.875328,0.8750619733659504,0.9342699465386667,"TCNWithAttention(
+  (network): TemporalConvNet(
+    (network): Sequential(
+      (0): TemporalBlock(
+        (conv1): Conv1d(1, 64, kernel_size=(2,), stride=(1,), padding=same)
+        (bn1): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout1): Dropout(p=0.2, inplace=False)
+        (conv2): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=same)
+        (bn2): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout2): Dropout(p=0.2, inplace=False)
+        (downsample): Conv1d(1, 64, kernel_size=(1,), stride=(1,))
+        (relu): ReLU()
+      )
+      (1): TemporalBlock(
+        (conv1): Conv1d(64, 128, kernel_size=(2,), stride=(1,), padding=same, dilation=(2,))
+        (bn1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout1): Dropout(p=0.2, inplace=False)
+        (conv2): Conv1d(128, 128, kernel_size=(2,), stride=(1,), padding=same, dilation=(2,))
+        (bn2): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout2): Dropout(p=0.2, inplace=False)
+        (downsample): Conv1d(64, 128, kernel_size=(1,), stride=(1,))
+        (relu): ReLU()
+      )
+    )
+  )
+  (attention): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=128, out_features=128, bias=True)
+  )
+  (layer_norm): LayerNorm((128,), eps=1e-05, elementwise_affine=True)
+  (global_pool): AdaptiveAvgPool1d(output_size=1)
+  (fc): Linear(in_features=128, out_features=2, bias=True)
+)"
+6.0,0.3,0.8753173333333333,0.8785368903431371,0.8753173333333333,0.8750516535972317,0.9343762648177778,"TCNWithAttention(
+  (network): TemporalConvNet(
+    (network): Sequential(
+      (0): TemporalBlock(
+        (conv1): Conv1d(1, 64, kernel_size=(2,), stride=(1,), padding=same)
+        (bn1): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout1): Dropout(p=0.2, inplace=False)
+        (conv2): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=same)
+        (bn2): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout2): Dropout(p=0.2, inplace=False)
+        (downsample): Conv1d(1, 64, kernel_size=(1,), stride=(1,))
+        (relu): ReLU()
+      )
+      (1): TemporalBlock(
+        (conv1): Conv1d(64, 128, kernel_size=(2,), stride=(1,), padding=same, dilation=(2,))
+        (bn1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout1): Dropout(p=0.2, inplace=False)
+        (conv2): Conv1d(128, 128, kernel_size=(2,), stride=(1,), padding=same, dilation=(2,))
+        (bn2): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (dropout2): Dropout(p=0.2, inplace=False)
+        (downsample): Conv1d(64, 128, kernel_size=(1,), stride=(1,))
+        (relu): ReLU()
+      )
+    )
+  )
+  (attention): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=128, out_features=128, bias=True)
+  )
+  (layer_norm): LayerNorm((128,), eps=1e-05, elementwise_affine=True)
+  (global_pool): AdaptiveAvgPool1d(output_size=1)
+  (fc): Linear(in_features=128, out_features=2, bias=True)
+)"
